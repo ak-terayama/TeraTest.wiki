@@ -15,7 +15,7 @@
   - WebGuide分類の利用可否
     - WebGuide分類に基づく推奨講座閲覧を可能とする設定（初期値はOFF）
       - サブシステム利用権限のREFACTが利用可の場合のみ有効
-   -WebGuide推奨講座リンク、WebGuideへのSSO設定
+   - WebGuide推奨講座リンク、WebGuideへのSSO設定
     - WebGuide（個人申込）での推奨講座閲覧を可能とする設定
       - WebGuide推奨講座リンク知用可の場合は、WebGuideへのSSO設定が必須である
         - WebGuideへのSSO設定内容は、SSO設定（cozumel→外部システム）で予め登録されておく必要がある
